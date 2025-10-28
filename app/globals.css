@@ -1,0 +1,40 @@
+@import "tailwindcss";
+h1,
+h2,
+h3 {
+  font-family: var(--font-inter);
+}
+body,
+p,
+span {
+  font-family: var(--font-poppins);
+}
+.glassy-nav {
+  @apply bg-gradient-to-br from-gray-900/30 to-white/10 backdrop-blur-md;
+}
+.glassy-search {
+  @apply bg-gradient-to-br from-yellow-500 to-black/70 backdrop-blur-md;
+}
+
+.scroll-border {
+  padding: 3px;
+  background: linear-gradient(90deg, #facc15, #fbbf24, #f59e0b, #facc15);
+  background-size: 300% 100%;
+  animation: scrollBorder 5s linear infinite;
+}
+
+@keyframes scrollBorder {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 300% 50%;
+  }
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
